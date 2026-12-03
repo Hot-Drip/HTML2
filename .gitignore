@@ -1,0 +1,20 @@
+# Hidden Mac system files (created automatically by Finder)
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Compressed archives and installers
+*.zip
+*.tar.gz
+*.dmg
+
+# Design source files & raw assets (keep only exported .jpg/.png/.svg/.webp)
+*.psd
+*.ai
+*.sketch
+*.fig
+
+# Personal notes or scratchpad folder inside the project
+_notes/
+_scratchpad/
