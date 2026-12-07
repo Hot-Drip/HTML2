@@ -214,15 +214,40 @@
             border-bottom: 2px dotted navy;
         }
 
+        #webd div p:first-of-type::first-line {
+            color: navy;
+        }
+
+        #webd div p:last-of-type {
+            font-style: italic;
+        }
+
         #newsletter form {
             width: 300px;
             margin: 0px auto;
+            background-color: #e5f420;
+            padding: 10px;
         }
 
         #newsletter input[type="submit"],
         #newsletter input[type="reset"] {
+            display: inline-block;
             width: 100px;
             margin-top: 10px;
+
+        }
+
+        /* formvalitation */
+        input:invalid {
+            border: 1px solid red;
+        }
+
+        input:valid {
+            border: 1px solid black;
+        }
+
+        input:focus {
+            border: 3px solid;
         }
     </style>
 </head>
