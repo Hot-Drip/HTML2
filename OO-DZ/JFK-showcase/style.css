@@ -37,11 +37,13 @@ nav a {
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
-    transition: background-color 03s ease-in-out;
+    transition: background-color 600ms ease-in-out, color 600ms ease-in-out;
 }
 
-nav a:hover {
-    background-color: #b8eee5;
+nav a:hover,
+nav a.active:hover {
+    background-color: #560dd4;
+    color: white;
 
 }
 
